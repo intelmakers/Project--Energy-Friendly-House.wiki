@@ -3,6 +3,8 @@ This project is created as a root project for sub-projects related to:
 - usage of 'green'/'free' energy of sun and wind for powering/charging of some electrical appliances in regular house
 - control and management of energy/power consumption made by the house appliances  
 
+
+
 Directions for elaboration:
 - DC. Solar panel arrays attached to window frame and charging accumulator batteries inside the house. Close windows may form one circuit. The accumulator batteries may serve as 5V/9V/12V DC power sources (ex.:  charger for detachable devices; power source for stationary low-power house appliances, devices and sensors; autonomous house security systems based only on low-power components; car-security system support when disconnected from accumulator during long time outages).
 
