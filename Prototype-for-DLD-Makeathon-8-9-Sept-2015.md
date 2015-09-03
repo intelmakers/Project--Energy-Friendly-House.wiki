@@ -5,7 +5,14 @@ AC Power Meter:
 - [Arduino Pro Mini uController](http://www.amazon.co.uk/gp/product/B00P2N6734?psc=1&redirect=true&ref_=oh_aui_detailpage_o01_s00)
 - [Relay Module](http://www.amazon.co.uk/gp/product/B00D5Q375G?psc=1&redirect=true&ref_=oh_aui_detailpage_o02_s00) 
 
+Solar charging:
+- [Solar Panels](http://www.ebay.com/itm/5V-250MA-1-25W-Mini-Solar-Panel-Module-DIY-for-Cell-Charger-/390902177571?hash=item5b0395df23)
+- [Diodes](http://www.ebay.com/itm/20pcs-40V-3A-SS34-1N5822-Type-A-SMD-Schottky-Diode-/181847187874?hash=item2a56efe1a2)
+
 DC Power Meter:
+- [Raspbery Pi model A](https://www.raspberrypi.org/products/model-a/)
+- [A2D Converter](https://www.abelectronics.co.uk/products/3/Raspberry-Pi-Model-A-and-B/17/ADC-Pi-V2---Raspberry-Pi-Analogue-to-Digital-converter)
+- [WiFi Dongle](http://www.edimax.com/edimax/merchandise/merchandise_detail/data/edimax/global/wireless_adapters_n150/ew-7811un)
    
 
 # Useful links
