@@ -11,7 +11,8 @@ Solar charging:
 
 DC Power Meter:
 - [Raspbery Pi model A](https://www.raspberrypi.org/products/model-a/)
-- [A2D Converter](https://www.abelectronics.co.uk/products/3/Raspberry-Pi-Model-A-and-B/17/ADC-Pi-V2---Raspberry-Pi-Analogue-to-Digital-converter)
+- [A2D Converter for voltage measurements](https://www.abelectronics.co.uk/products/3/Raspberry-Pi-Model-A-and-B/17/ADC-Pi-V2---Raspberry-Pi-Analogue-to-Digital-converter)
+- [Current sensor](http://hobbycomponents.com/sensors/217-5a-range-acs712t-elc-05b-current-sensor-module)
 - [WiFi Dongle](http://www.edimax.com/edimax/merchandise/merchandise_detail/data/edimax/global/wireless_adapters_n150/ew-7811un)
    
 
